@@ -815,7 +815,7 @@ if st.session_state.get('results'):
                 ic1, ic2 = st.columns(2)
                 with ic1: st.metric("SERVICE queries", intent_col.get('SERVICE',0))
                 with ic2: st.metric("INFORMATIVE queries", intent_col.get('INFORMATIVE',0))
-            st.dataframe(pd.DataFrame(opps), use_container_width=True, hide_index=True)
+            st.dataframe(pd.DataFrame(opps), use_container_width=True, hide_index=True, height=600)
 
         qw = results.get('quick_wins', [])
         if qw:
